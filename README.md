@@ -27,7 +27,7 @@
 
 ## 📌 At a glance
 
-<img src="assets/at-a-glance.svg" width="100%" alt="At a glance: Founding Engineer (AI/ML) at Movigo since April 2026; 3 internships in data science and AI; 46 public projects across 7 areas; B.Tech + M.Tech in AI and Data Science at DAVV Indore, CGPA 8.2" />
+<img src="assets/at-a-glance.svg" width="100%" alt="At a glance: Founding Engineer (AI/ML) at Movigo since April 2026; 3 internships in data science and AI; 47 public projects across 7 areas; B.Tech + M.Tech in AI and Data Science at DAVV Indore, CGPA 8.2" />
 
 ## 🛠️ Skills
 
@@ -125,7 +125,8 @@ LLM agents that plan, use tools and check their own work before acting.
 
 | Also in agent systems | What it does | Stack |
 |---|---|---|
-| [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk) | Real-time AI voice receptionist for local businesses: answers FAQs, books appointments from natural-language dates, hands off to a human, and lets callers interrupt mid-sentence | WebSocket audio, speech to text, text to speech |
+| [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk) | Real-time AI voice receptionist for local businesses: answers FAQs, books appointments from natural-language dates, hands off to a human, and lets callers interrupt mid-sentence. New Bargain module: a Hinglish wholesale negotiation agent where deterministic Python picks every price and a guard checks each spoken sentence | WebSocket audio, speech to text, text to speech |
+| [AI Brand Assistant](https://github.com/Mokshitsharma/ai-brand-assistant) | AI brand strategist with a separate, persistent memory per brand: generates and refines name, tagline and audience. [Live demo](https://aibrandassistantms.vercel.app/) | FastAPI, Groq, Neon Postgres, Vercel |
 
 ### 🏭 Production platforms
 
@@ -191,7 +192,7 @@ Predicts which customers will churn, explains why in plain language and maps eac
 | More models | What it does | Stack |
 |---|---|---|
 | [CricXAI](https://github.com/Mokshitsharma/CricXAI) | Prescriptive ODI cricket strategy: scores every delivery a bowling side could bowl now, for a batsman, bowler type and match situation | FastAPI, ML |
-| [Sensei](https://github.com/Mokshitsharma/Sensei) | Trading-intelligence research for Nifty 50 stocks: five model families vote on one explainable BUY/SELL/HOLD signal. For education | PyTorch, SHAP, FinBERT |
+| [Sensei](https://github.com/Mokshitsharma/Sensei) | Calibrated price-target probabilities for 58 NSE stocks, published every evening by GitHub Actions and scored automatically into a public track record; audited for leakage. For education | LightGBM, SHAP, GitHub Actions |
 | [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics) | Upload a CSV or XLSX: cleaning, EDA, automatic model training, SHAP and an AI-written executive report | scikit-learn, SHAP, Gemini |
 | [FounderLens AI](https://github.com/Mokshitsharma/FounderLens-AI) | AI data analyst for founders: charts plus Gemini-written insights, risks and actions | Streamlit, Plotly, Gemini |
 | [Disaster Response Assistant](https://github.com/Mokshitsharma/Disaster-Response-Assistant) | Emergency guidance chat with live web search, memory and severity scoring | Claude, Streamlit |
