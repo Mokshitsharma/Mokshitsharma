@@ -55,9 +55,10 @@ def glance():
 
 
 # ---------------------------------------------------------------- projects by area (counted from README.md)
-AREAS = [("Agent systems", "agent-systems"), ("Production platforms", "production-platforms"), ("Full-stack and systems", "full-stack-and-systems"),
-         ("Machine learning and XAI", "machine-learning-and-explainable-ai"), ("Data analysis and BI", "data-analysis-and-bi"),
-         ("Computer vision", "computer-vision"), ("Automation tools", "automation-tools")]
+AREAS = [("Machine learning and XAI", "machine-learning-and-explainable-ai"), ("Agent systems", "agent-systems"),
+         ("Data analysis and BI", "data-analysis-and-bi"), ("Computer vision", "computer-vision"),
+         ("Production platforms", "production-platforms"), ("Full-stack and systems", "full-stack-and-systems"),
+         ("Automation tools", "automation-tools")]
 
 
 def area_counts():

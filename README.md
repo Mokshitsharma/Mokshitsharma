@@ -20,7 +20,7 @@
 
 - Integrated B.Tech + M.Tech in **Artificial Intelligence & Data Science** at DAVV, Indore. CGPA 8.2, graduating 2028.
 - **Founding Engineer (AI/ML) at Movigo**, a live B2B logistics marketplace in Indore. I built its core platform, an AI voice agent and the surge-pricing model.
-- I build **LLM and agentic systems** that check their own work: cited RAG answers, guarded agent payouts, MCP servers tested against real APIs.
+- I build **machine-learning models with honest evaluation** (calibrated, leak-tested, explained with SHAP) and **LLM and agentic systems** that check their own work: cited RAG answers, guarded agent payouts, MCP servers tested against real APIs.
 - I like the architecture under the model: how requests flow, where a system fails and how to make it recover.
 - Goal: production AI systems people can trust with real work.
 
@@ -33,8 +33,8 @@
 
 <table>
 <tr><td width="200"><b>🐍 Languages</b></td><td><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" /></td></tr>
-<tr><td width="200"><b>🤖 Agentic AI and LLMs</b></td><td><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/MCP-0B1628?style=for-the-badge" alt="MCP" /> <img src="https://img.shields.io/badge/RAG-0B1628?style=for-the-badge" alt="RAG" /> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Chroma-0B1628?style=for-the-badge" alt="Chroma" /> <img src="https://img.shields.io/badge/Human_in_the_loop-0B1628?style=for-the-badge" alt="Human in the loop" /></td></tr>
 <tr><td width="200"><b>🧠 Machine learning</b></td><td><img src="https://img.shields.io/badge/scikit----learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit--learn" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" /> <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge" alt="LightGBM" /> <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge" alt="CatBoost" /> <img src="https://img.shields.io/badge/SHAP-0B1628?style=for-the-badge" alt="SHAP" /> <img src="https://img.shields.io/badge/FinBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="FinBERT" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" /></td></tr>
+<tr><td width="200"><b>🤖 Agentic AI and LLMs</b></td><td><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/MCP-0B1628?style=for-the-badge" alt="MCP" /> <img src="https://img.shields.io/badge/RAG-0B1628?style=for-the-badge" alt="RAG" /> <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Chroma-0B1628?style=for-the-badge" alt="Chroma" /> <img src="https://img.shields.io/badge/Human_in_the_loop-0B1628?style=for-the-badge" alt="Human in the loop" /></td></tr>
 <tr><td width="200"><b>📊 Data and BI</b></td><td><img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" /> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /></td></tr>
 <tr><td width="200"><b>🌐 Web and backend</b></td><td><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></td></tr>
 <tr><td width="200"><b>🗄️ Databases</b></td><td><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" /></td></tr>
@@ -72,11 +72,52 @@ Built chatbots and ML solutions for client projects.
 
 ## 🚀 Projects
 
-Grouped the way I work: agent systems first, then the platforms, products, models and analyses around them.
+AI/ML first: models and explainable AI, then agent systems and data work, then the software that ships them.
 
 <img src="assets/projects-by-area.svg" width="100%" alt="Bar chart of public projects by area" />
 
-**Jump to:** [Agent systems](#-agent-systems) · [Production platforms](#-production-platforms) · [Full-stack and systems](#-full-stack-and-systems) · [Machine learning and explainable AI](#-machine-learning-and-explainable-ai) · [Data analysis and BI](#-data-analysis-and-bi) · [Computer vision](#-computer-vision) · [Automation tools](#-automation-tools)
+**Jump to:** [Machine learning and explainable AI](#-machine-learning-and-explainable-ai) · [Agent systems](#-agent-systems) · [Data analysis and BI](#-data-analysis-and-bi) · [Computer vision](#-computer-vision) · [Production platforms](#-production-platforms) · [Full-stack and systems](#-full-stack-and-systems) · [Automation tools](#-automation-tools)
+
+### 🧠 Machine learning and explainable AI
+
+Models that explain their answers, from tabular ML to multi-model signals.
+
+<table>
+<tr>
+<td width="44%" valign="middle">
+
+<a href="https://github.com/Mokshitsharma/Customer-Churn-XAI"><img src="assets/project-cards/churn-xai.svg" width="100%" alt="Customer churn with explainable AI: what it is, how it works in three steps, and its key results" /></a>
+
+</td>
+<td valign="top">
+
+#### [Customer churn with explainable AI](https://github.com/Mokshitsharma/Customer-Churn-XAI)
+Predicts which customers will churn, explains why in plain language and maps each reason to a retention action.
+
+<sub>XGBoost · SHAP · scikit-learn · Streamlit · ~7K customers</sub><br/>
+[Live demo](https://customer-churn-explanation.streamlit.app/)
+
+</td>
+</tr>
+</table>
+
+| More models | What it does | Stack |
+|---|---|---|
+| [CricXAI](https://github.com/Mokshitsharma/CricXAI) | Prescriptive ODI cricket strategy: scores every delivery a bowling side could bowl now, for a batsman, bowler type and match situation | FastAPI, ML |
+| [Sensei](https://github.com/Mokshitsharma/Sensei) | Calibrated price-target probabilities for 58 NSE stocks, published every evening by GitHub Actions and scored automatically into a public track record; audited for leakage. For education | LightGBM, SHAP, GitHub Actions |
+| [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics) | Upload a CSV or XLSX: cleaning, EDA, automatic model training, SHAP and an AI-written executive report | scikit-learn, SHAP, Gemini |
+| [FounderLens AI](https://github.com/Mokshitsharma/FounderLens-AI) | AI data analyst for founders: charts plus Gemini-written insights, risks and actions | Streamlit, Plotly, Gemini |
+| [Disaster Response Assistant](https://github.com/Mokshitsharma/Disaster-Response-Assistant) | Emergency guidance chat with live web search, memory and severity scoring | Claude, Streamlit |
+| [Finsight](https://github.com/Mokshitsharma/Finsight) | Measures how real-world events moved a stock | Streamlit, Plotly, yfinance |
+| [Spam Mail Detector](https://github.com/Mokshitsharma/Spam-Mail-Detector) | TF-IDF with Naive Bayes vs LinearSVC, 96–98% accuracy on UCI SMS Spam | scikit-learn |
+| [Credit Card Default](https://github.com/Mokshitsharma/Credit-Card-Default) | Default prediction on 30,000 clients: Logistic Regression vs Random Forest vs XGBoost | scikit-learn, XGBoost |
+| [Credit Card Fraud Detection](https://github.com/Mokshitsharma/Credit-Card-Fraud-Detection) | SMOTE plus Random Forest, judged on ROC and precision-recall | scikit-learn, imbalanced-learn |
+| [Customer Churn Prediction](https://github.com/Mokshitsharma/Customer-Churn-Prediction) | EDA and churn modelling on the Telco dataset | pandas, scikit-learn |
+| [Kaggle Competitions](https://github.com/Mokshitsharma/Kaggle-Competitions) | Stacked HistGradientBoosting + XGBoost regression; blended CatBoost + LightGBM classification | XGBoost, CatBoost, LightGBM |
+| [Product Recommendation System](https://github.com/Mokshitsharma/Product-Recommendation-System) | Amazon product recommender with TF-IDF and cosine similarity | scikit-learn |
+| [House Price Regression](https://github.com/Mokshitsharma/House-Price-Regression) | Reusable tabular regressor: picks the model with the lower RMSE and saves it | scikit-learn pipelines |
+| [Handwritten Digit Classifier](https://github.com/Mokshitsharma/Handwritten-Digit-Classifier) | Scaled SVM on scikit-learn's digits, 98% test accuracy | scikit-learn |
+| [Reddit Sentiment Analysis](https://github.com/Mokshitsharma/Reddit-Sentiment-Analysis) | TF-IDF with Logistic Regression and Naive Bayes on 50,000+ Reddit posts | scikit-learn |
 
 ### 🤖 Agent systems
 
@@ -128,6 +169,31 @@ LLM agents that plan, use tools and check their own work before acting.
 | [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk) | Real-time AI voice receptionist for local businesses: answers FAQs, books appointments from natural-language dates, hands off to a human, and lets callers interrupt mid-sentence. New Bargain module: a Hinglish wholesale negotiation agent where deterministic Python picks every price and a guard checks each spoken sentence | WebSocket audio, speech to text, text to speech |
 | [AI Brand Assistant](https://github.com/Mokshitsharma/ai-brand-assistant) | AI brand strategist with a separate, persistent memory per brand: generates and refines name, tagline and audience. [Live demo](https://aibrandassistantms.vercel.app/) | FastAPI, Groq, Neon Postgres, Vercel |
 
+### 📊 Data analysis and BI
+
+Questions answered with SQL, Python and Power BI.
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Paytm stock dashboard](https://github.com/Mokshitsharma/Paytm-stock-dashboard) | Share price since IPO, annotated with key events, against Jio Financial, HDFC Bank, ICICI Bank and SBI | Python ETL, Power BI |
+| [NIFTY 50 dashboard](https://github.com/Mokshitsharma/NIFTY50-Dashboard) | Fundamentals and price history for all 50 constituents | pandas, yfinance, Power BI |
+| [NIFTY 50 live](https://github.com/Mokshitsharma/NIFTY50-Live) | Polls prices and fundamentals for all 50 stocks every minute | yfinance |
+| [Zomato SQL analysis](https://github.com/Mokshitsharma/Zomato-SQL-EDA-Visualization) | ~9,500 restaurants in 15 countries: joins, CTEs and window functions | SQLite, pandas, Seaborn |
+| [Lamborghini sales](https://github.com/Mokshitsharma/Lamborghini-sales-analysis) | Customer segments, models, dealer performance against target, marketing ROI | Python, Power BI |
+| [BMW sales](https://github.com/Mokshitsharma/BMW-sales-analysis) | Worldwide sales 2010–2024 | pandas, Power BI |
+| [YouTube channel analysis](https://github.com/Mokshitsharma/YouTube-Channel-Analysis) | Every video of a channel via the YouTube Data API, engagement metrics | requests, pandas, Power BI |
+| [Quick-commerce inventory](https://github.com/Mokshitsharma/Quick-Commerce-Inventory) | 3,732 SKUs cleaned; 12.14% out of stock flagged in a low-stock report | pandas |
+| [EDA with pandas](https://github.com/Mokshitsharma/EDA-with-pandas) | Reusable EDA script for any CSV | pandas, matplotlib |
+
+### 👁️ Computer vision
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Face Attendance](https://github.com/Mokshitsharma/Face-Attendance) | Register faces by webcam, recognise them live, log attendance, export reports by date | face_recognition, OpenCV, SQLite |
+| [MoodMate](https://github.com/Mokshitsharma/MoodMate) | Real-time facial emotion detection | Streamlit, deep learning |
+| [Face detection](https://github.com/Mokshitsharma/Face-Detection) | Real-time webcam face detection | OpenCV Haar cascades |
+| [Motion detection](https://github.com/Mokshitsharma/Motion-Detection) | Highlights moving objects with background subtraction | OpenCV, NumPy |
+
 ### 🏭 Production platforms
 
 Systems built for real teams and real customers.
@@ -165,72 +231,6 @@ Beginner-friendly tutorials on how apps like Uber, Netflix, IRCTC and Rapido cou
 | [Refera](https://github.com/Mokshitsharma/Refera) | Fintech referral platform: lead pipeline, multi-level commissions into an append-only ledger, KYC-gated withdrawals |
 | [Dairy Collection Manager](https://github.com/Mokshitsharma/Dairy-Collection-Manager) | Daily milk register, supplier rate charts, per-supplier ledger, advances with EMI recovery. React, Supabase |
 | [Portfolio](https://github.com/Mokshitsharma/Portfolio) | Scroll-driven 3D house in three.js with prerendered React pages and case studies |
-
-### 🧠 Machine learning and explainable AI
-
-Models that explain their answers, from tabular ML to multi-model signals.
-
-<table>
-<tr>
-<td width="44%" valign="middle">
-
-<a href="https://github.com/Mokshitsharma/Customer-Churn-XAI"><img src="assets/project-cards/churn-xai.svg" width="100%" alt="Customer churn with explainable AI: what it is, how it works in three steps, and its key results" /></a>
-
-</td>
-<td valign="top">
-
-#### [Customer churn with explainable AI](https://github.com/Mokshitsharma/Customer-Churn-XAI)
-Predicts which customers will churn, explains why in plain language and maps each reason to a retention action.
-
-<sub>XGBoost · SHAP · scikit-learn · Streamlit · ~7K customers</sub><br/>
-[Live demo](https://customer-churn-explanation.streamlit.app/)
-
-</td>
-</tr>
-</table>
-
-| More models | What it does | Stack |
-|---|---|---|
-| [CricXAI](https://github.com/Mokshitsharma/CricXAI) | Prescriptive ODI cricket strategy: scores every delivery a bowling side could bowl now, for a batsman, bowler type and match situation | FastAPI, ML |
-| [Sensei](https://github.com/Mokshitsharma/Sensei) | Calibrated price-target probabilities for 58 NSE stocks, published every evening by GitHub Actions and scored automatically into a public track record; audited for leakage. For education | LightGBM, SHAP, GitHub Actions |
-| [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics) | Upload a CSV or XLSX: cleaning, EDA, automatic model training, SHAP and an AI-written executive report | scikit-learn, SHAP, Gemini |
-| [FounderLens AI](https://github.com/Mokshitsharma/FounderLens-AI) | AI data analyst for founders: charts plus Gemini-written insights, risks and actions | Streamlit, Plotly, Gemini |
-| [Disaster Response Assistant](https://github.com/Mokshitsharma/Disaster-Response-Assistant) | Emergency guidance chat with live web search, memory and severity scoring | Claude, Streamlit |
-| [Finsight](https://github.com/Mokshitsharma/Finsight) | Measures how real-world events moved a stock | Streamlit, Plotly, yfinance |
-| [Spam Mail Detector](https://github.com/Mokshitsharma/Spam-Mail-Detector) | TF-IDF with Naive Bayes vs LinearSVC, 96–98% accuracy on UCI SMS Spam | scikit-learn |
-| [Credit Card Default](https://github.com/Mokshitsharma/Credit-Card-Default) | Default prediction on 30,000 clients: Logistic Regression vs Random Forest vs XGBoost | scikit-learn, XGBoost |
-| [Credit Card Fraud Detection](https://github.com/Mokshitsharma/Credit-Card-Fraud-Detection) | SMOTE plus Random Forest, judged on ROC and precision-recall | scikit-learn, imbalanced-learn |
-| [Customer Churn Prediction](https://github.com/Mokshitsharma/Customer-Churn-Prediction) | EDA and churn modelling on the Telco dataset | pandas, scikit-learn |
-| [Kaggle Competitions](https://github.com/Mokshitsharma/Kaggle-Competitions) | Stacked HistGradientBoosting + XGBoost regression; blended CatBoost + LightGBM classification | XGBoost, CatBoost, LightGBM |
-| [Product Recommendation System](https://github.com/Mokshitsharma/Product-Recommendation-System) | Amazon product recommender with TF-IDF and cosine similarity | scikit-learn |
-| [House Price Regression](https://github.com/Mokshitsharma/House-Price-Regression) | Reusable tabular regressor: picks the model with the lower RMSE and saves it | scikit-learn pipelines |
-| [Handwritten Digit Classifier](https://github.com/Mokshitsharma/Handwritten-Digit-Classifier) | Scaled SVM on scikit-learn's digits, 98% test accuracy | scikit-learn |
-| [Reddit Sentiment Analysis](https://github.com/Mokshitsharma/Reddit-Sentiment-Analysis) | TF-IDF with Logistic Regression and Naive Bayes on 50,000+ Reddit posts | scikit-learn |
-
-### 📊 Data analysis and BI
-
-Questions answered with SQL, Python and Power BI.
-
-| Project | What it does | Stack |
-|---|---|---|
-| [Paytm stock dashboard](https://github.com/Mokshitsharma/Paytm-stock-dashboard) | Share price since IPO, annotated with key events, against Jio Financial, HDFC Bank, ICICI Bank and SBI | Python ETL, Power BI |
-| [NIFTY 50 dashboard](https://github.com/Mokshitsharma/NIFTY50-Dashboard) | Fundamentals and price history for all 50 constituents | pandas, yfinance, Power BI |
-| [NIFTY 50 live](https://github.com/Mokshitsharma/NIFTY50-Live) | Polls prices and fundamentals for all 50 stocks every minute | yfinance |
-| [Zomato SQL analysis](https://github.com/Mokshitsharma/Zomato-SQL-EDA-Visualization) | ~9,500 restaurants in 15 countries: joins, CTEs and window functions | SQLite, pandas, Seaborn |
-| [Lamborghini sales](https://github.com/Mokshitsharma/Lamborghini-sales-analysis) | Customer segments, models, dealer performance against target, marketing ROI | Python, Power BI |
-| [BMW sales](https://github.com/Mokshitsharma/BMW-sales-analysis) | Worldwide sales 2010–2024 | pandas, Power BI |
-| [YouTube channel analysis](https://github.com/Mokshitsharma/YouTube-Channel-Analysis) | Every video of a channel via the YouTube Data API, engagement metrics | requests, pandas, Power BI |
-| [Quick-commerce inventory](https://github.com/Mokshitsharma/Quick-Commerce-Inventory) | 3,732 SKUs cleaned; 12.14% out of stock flagged in a low-stock report | pandas |
-| [EDA with pandas](https://github.com/Mokshitsharma/EDA-with-pandas) | Reusable EDA script for any CSV | pandas, matplotlib |
-
-### 👁️ Computer vision
-
-| Project | What it does | Stack |
-|---|---|---|
-| [Face Attendance](https://github.com/Mokshitsharma/Face-Attendance) | Register faces by webcam, recognise them live, log attendance, export reports by date | face_recognition, OpenCV, SQLite |
-| [MoodMate](https://github.com/Mokshitsharma/MoodMate) | Real-time facial emotion detection | Streamlit, deep learning |
-| [Face detection](https://github.com/Mokshitsharma/Face-Detection) | Real-time webcam face detection | OpenCV Haar cascades |
-| [Motion detection](https://github.com/Mokshitsharma/Motion-Detection) | Highlights moving objects with background subtraction | OpenCV, NumPy |
 
 ### ⚙️ Automation tools
 
