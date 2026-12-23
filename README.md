@@ -103,8 +103,8 @@ Predicts which customers will churn, explains why in plain language and maps eac
 
 | More models | What it does | Stack |
 |---|---|---|
-| [CricXAI](https://github.com/Mokshitsharma/CricXAI) | Prescriptive ODI cricket strategy: scores every delivery a bowling side could bowl now, for a batsman, bowler type and match situation | FastAPI, ML |
-| [Sensei](https://github.com/Mokshitsharma/Sensei) | Calibrated price-target probabilities for 58 NSE stocks, published every evening by GitHub Actions and scored automatically into a public track record; audited for leakage. For education | LightGBM, SHAP, GitHub Actions |
+| [CricXAI](https://github.com/Mokshitsharma/CricXAI) | Prescriptive ODI cricket strategy: scores every delivery a bowling side could bowl now, for a batsman, bowler type and match situation. [Live demo](https://cricxai.streamlit.app) | FastAPI, ML |
+| [Sensei](https://github.com/Mokshitsharma/Sensei) | Calibrated price-target probabilities for 58 NSE stocks, published by GitHub Actions and scored automatically; only calls made public before the market opens count. Audited for leakage. For education. [Live site](https://sensei-1.vercel.app) | LightGBM, SHAP, GitHub Actions |
 | [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics) | Upload a CSV or XLSX: cleaning, EDA, automatic model training, SHAP and an AI-written executive report | scikit-learn, SHAP, Gemini |
 | [FounderLens AI](https://github.com/Mokshitsharma/FounderLens-AI) | AI data analyst for founders: charts plus Gemini-written insights, risks and actions | Streamlit, Plotly, Gemini |
 | [Disaster Response Assistant](https://github.com/Mokshitsharma/Disaster-Response-Assistant) | Emergency guidance chat with live web search, memory and severity scoring | Claude, Streamlit |
@@ -149,7 +149,8 @@ LLM agents that plan, use tools and check their own work before acting.
 <a href="https://github.com/Mokshitsharma/docIQ"><img src="assets/project-cards/dociq.svg" width="100%" alt="docIQ: what it is, how it works in three steps, and its key results" /></a>
 
 
-<sub>Node.js · Express · MongoDB · Next.js · Chroma · BullMQ/Redis</sub>
+<sub>Node.js · Express · MongoDB · Next.js · Chroma · BullMQ/Redis</sub><br/>
+[Live demo](https://doc-iq-rose.vercel.app)
 
 </td>
 <td width="50%" valign="top">
@@ -166,7 +167,7 @@ LLM agents that plan, use tools and check their own work before acting.
 
 | Also in agent systems | What it does | Stack |
 |---|---|---|
-| [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk) | Real-time AI voice receptionist for local businesses: answers FAQs, books appointments from natural-language dates, hands off to a human, and lets callers interrupt mid-sentence. New Bargain module: a Hinglish wholesale negotiation agent where deterministic Python picks every price and a guard checks each spoken sentence | WebSocket audio, speech to text, text to speech |
+| [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk) | Voice agent that bargains like a shopkeeper: call a fictional store from your browser and haggle in English. Rules set every price, the LLM only phrases it, and a guard checks each sentence. 0 below-floor prices in 1,000,000 simulated negotiations. [Live demo](https://voicedesk-vv03.onrender.com) | Node.js, WebSocket, Groq Whisper, MongoDB |
 | [AI Brand Assistant](https://github.com/Mokshitsharma/ai-brand-assistant) | AI brand strategist with a separate, persistent memory per brand: generates and refines name, tagline and audience. [Live demo](https://aibrandassistantms.vercel.app/) | FastAPI, Groq, Neon Postgres, Vercel |
 
 ### 📊 Data analysis and BI
