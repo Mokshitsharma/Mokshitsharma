@@ -116,7 +116,7 @@ CARDS = {
               ["Say \"Jarvis\": it opens apps, sets reminders, tracks tasks",
                "Agents find jobs and apply on 12 job boards",
                "A supervisor agent checks every application first"],
-              ["1,004", "job emails in 11 weeks"], ["~40", "people and firms replied"], BLUE),
+              ["1,004", "job emails in 11 weeks"], ["1,473", "automated tests pass"], BLUE),
     "system-design-atlas": ("System Design Atlas", "How apps like Uber, Netflix and IRCTC could be built",
                             ["Pick an app and read its design step by step",
                              "Watch a request travel through the system",
