@@ -19,6 +19,7 @@
 ## 👋 About
 
 - Integrated B.Tech + M.Tech in **Artificial Intelligence & Data Science** at DAVV, Indore. CGPA 8.2, graduating 2028.
+- **AI/ML Engineer at Astrapse Labs (Dec 2026 - Present)**
 - **Founding Engineer (AI/ML) at Movigo, Apr 2026 - Nov 2026**, a live B2B logistics marketplace in Indore. I built its core platform, an AI voice agent and the surge-pricing model.
 - I build **machine-learning models with honest evaluation** (calibrated, leak-tested, explained with SHAP) and **LLM and agentic systems** that check their own work: cited RAG answers, guarded agent payouts, MCP servers tested against real APIs.
 - I like the architecture under the model: how requests flow, where a system fails and how to make it recover.
