@@ -19,7 +19,7 @@
 ## 👋 About
 
 - Integrated B.Tech + M.Tech in **Artificial Intelligence & Data Science** at DAVV, Indore. CGPA 8.2, graduating 2028.
-- **Founding Engineer (AI/ML) at Movigo**, a live B2B logistics marketplace in Indore. I built its core platform, an AI voice agent and the surge-pricing model.
+- **Founding Engineer (AI/ML) at Movigo, Apr 2026 - Nov 2026**, a live B2B logistics marketplace in Indore. I built its core platform, an AI voice agent and the surge-pricing model.
 - I build **machine-learning models with honest evaluation** (calibrated, leak-tested, explained with SHAP) and **LLM and agentic systems** that check their own work: cited RAG answers, guarded agent payouts, MCP servers tested against real APIs.
 - I like the architecture under the model: how requests flow, where a system fails and how to make it recover.
 - Goal: production AI systems people can trust with real work.
@@ -27,7 +27,7 @@
 
 ## 📌 At a glance
 
-<img src="assets/at-a-glance.svg" width="100%" alt="At a glance: Founding Engineer (AI/ML) at Movigo since April 2026; 3 internships in data science and AI; 47 public projects across 7 areas; B.Tech + M.Tech in AI and Data Science at DAVV Indore, CGPA 8.2" />
+<img src="assets/at-a-glance.svg" width="100%" alt="At a glance: Founding Engineer (AI/ML) at Movigo, Apr 2026 - Nov 2026; 3 internships in data science and AI; 47 public projects across 7 areas; B.Tech + M.Tech in AI and Data Science at DAVV Indore, CGPA 8.2" />
 
 ## 🛠️ Skills
 
@@ -46,7 +46,7 @@
 ## 💼 Experience
 
 ### Movigo Innovations Pvt. Ltd.
-**Founding Engineer (AI/ML)** · Apr 2026 – Present · Indore
+**Founding Engineer (AI/ML)** · Apr 2026 - Nov 2026 · Indore
 
 A live B2B intra-city logistics marketplace. The codebase is private, so this is a high-level view only.
 
@@ -55,7 +55,7 @@ A live B2B intra-city logistics marketplace. The codebase is private, so this is
 - Built the core platform from zero and designed the system architecture
 - Built an AI voice agent that resolves ~81% of inbound support calls
 - Built the surge-pricing model; improved driver availability and dispatch
-- Review code written by 2 full-stack engineers and by AI coding tools
+- Reviewed code written by 2 full-stack engineers and by AI coding tools
 
 ### Kangaroo Software
 **Data Scientist Intern** · Dec 2025 – Feb 2026
