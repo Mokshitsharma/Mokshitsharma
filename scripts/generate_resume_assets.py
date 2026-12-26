@@ -38,9 +38,9 @@ def wrap(s, n):
 
 # ---------------------------------------------------------------- at a glance
 def glance():
-    tiles = [("Founding Engineer", "AI/ML at Movigo", "since Apr 2026, live B2B logistics", CYAN),
+    tiles = [("Founding Engineer", "AI/ML at Movigo", "Apr 2026 - Nov 2026, B2B logistics", CYAN),
              ("3 internships", "data science and AI", "Kangaroo, Evoastra, Cognifyz", BLUE),
-             (f"{count_projects()} public projects", "across 7 areas", "agents, ML, data, full-stack and more", CYAN),
+             (f"{count_projects()} public projects", f"across {len(AREAS)} areas", "agents, ML, data, full-stack and more", CYAN),
              ("B.Tech + M.Tech", "AI and Data Science", "DAVV Indore, CGPA 8.2, 2028", BLUE)]
     w, h, pad, gap = 1200, 170, 24, 16
     tw = (w - 2 * pad - 3 * gap) / 4
@@ -51,12 +51,12 @@ def glance():
         body += f'<rect x="{x}" y="{pad}" width="4" height="{h - 2 * pad}" rx="2" fill="{col}"/>'
         body += t(x + 22, pad + 44, big, 24, TEXT, 700) + t(x + 22, pad + 72, mid, 16, col, 600) + t(x + 22, pad + 100, small, 13, DIM)
     (A / "at-a-glance.svg").write_text(svg(w, h, body, "At a glance: Founding Engineer (AI/ML) at Movigo; 3 internships; "
-                                           f"{count_projects()} public projects across 7 areas; B.Tech + M.Tech in AI and Data Science, DAVV Indore"), encoding="utf-8")
+                                           f"{count_projects()} public projects across {len(AREAS)} areas; B.Tech + M.Tech in AI and Data Science, DAVV Indore"), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- projects by area (counted from README.md)
 AREAS = [("Machine learning and XAI", "machine-learning-and-explainable-ai"), ("Agent systems", "agent-systems"),
-         ("Data analysis and BI", "data-analysis-and-bi"), ("Computer vision", "computer-vision"),
+         ("Data analysis and BI", "data-analysis-and-bi"),
          ("Production platforms", "production-platforms"), ("Full-stack and systems", "full-stack-and-systems"),
          ("Automation tools", "automation-tools")]
 

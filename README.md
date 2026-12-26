@@ -28,7 +28,7 @@
 
 ## 📌 At a glance
 
-<img src="assets/at-a-glance.svg" width="100%" alt="At a glance: Founding Engineer (AI/ML) at Movigo, Apr 2026 - Nov 2026; 3 internships in data science and AI; 47 public projects across 7 areas; B.Tech + M.Tech in AI and Data Science at DAVV Indore, CGPA 8.2" />
+<img src="assets/at-a-glance.svg" width="100%" alt="At a glance: Founding Engineer (AI/ML) at Movigo, Apr 2026 - Nov 2026; 3 internships in data science and AI; 23 public projects across 6 areas; B.Tech + M.Tech in AI and Data Science at DAVV Indore, CGPA 8.2" />
 
 ## 🛠️ Skills
 
@@ -59,7 +59,7 @@ A live B2B intra-city logistics marketplace. The codebase is private, so this is
 - Reviewed code written by 2 full-stack engineers and by AI coding tools
 
 ### Kangaroo Software
-**Data Scientist Intern** · Dec 2025 – Feb 2026
+**Data Science Intern** · Oct 2025 – Jan 2026
 
 Built chatbots and ML solutions for client projects.
 
@@ -77,7 +77,7 @@ AI/ML first: models and explainable AI, then agent systems and data work, then t
 
 <img src="assets/projects-by-area.svg" width="100%" alt="Bar chart of public projects by area" />
 
-**Jump to:** [Machine learning and explainable AI](#-machine-learning-and-explainable-ai) · [Agent systems](#-agent-systems) · [Data analysis and BI](#-data-analysis-and-bi) · [Computer vision](#-computer-vision) · [Production platforms](#-production-platforms) · [Full-stack and systems](#-full-stack-and-systems) · [Automation tools](#-automation-tools)
+**Jump to:** [Machine learning and explainable AI](#-machine-learning-and-explainable-ai) · [Agent systems](#-agent-systems) · [Data analysis and BI](#-data-analysis-and-bi) · [Production platforms](#-production-platforms) · [Full-stack and systems](#-full-stack-and-systems) · [Automation tools](#-automation-tools)
 
 ### 🧠 Machine learning and explainable AI
 
@@ -110,15 +110,7 @@ Predicts which customers will churn, explains why in plain language and maps eac
 | [FounderLens AI](https://github.com/Mokshitsharma/FounderLens-AI) | AI data analyst for founders: charts plus Gemini-written insights, risks and actions | Streamlit, Plotly, Gemini |
 | [Disaster Response Assistant](https://github.com/Mokshitsharma/Disaster-Response-Assistant) | Emergency guidance chat with live web search, memory and severity scoring | Claude, Streamlit |
 | [Finsight](https://github.com/Mokshitsharma/Finsight) | Measures how real-world events moved a stock | Streamlit, Plotly, yfinance |
-| [Spam Mail Detector](https://github.com/Mokshitsharma/Spam-Mail-Detector) | TF-IDF with Naive Bayes vs LinearSVC, 96–98% accuracy on UCI SMS Spam | scikit-learn |
-| [Credit Card Default](https://github.com/Mokshitsharma/Credit-Card-Default) | Default prediction on 30,000 clients: Logistic Regression vs Random Forest vs XGBoost | scikit-learn, XGBoost |
-| [Credit Card Fraud Detection](https://github.com/Mokshitsharma/Credit-Card-Fraud-Detection) | SMOTE plus Random Forest, judged on ROC and precision-recall | scikit-learn, imbalanced-learn |
-| [Customer Churn Prediction](https://github.com/Mokshitsharma/Customer-Churn-Prediction) | EDA and churn modelling on the Telco dataset | pandas, scikit-learn |
 | [Kaggle Competitions](https://github.com/Mokshitsharma/Kaggle-Competitions) | Stacked HistGradientBoosting + XGBoost regression; blended CatBoost + LightGBM classification | XGBoost, CatBoost, LightGBM |
-| [Product Recommendation System](https://github.com/Mokshitsharma/Product-Recommendation-System) | Amazon product recommender with TF-IDF and cosine similarity | scikit-learn |
-| [House Price Regression](https://github.com/Mokshitsharma/House-Price-Regression) | Reusable tabular regressor: picks the model with the lower RMSE and saves it | scikit-learn pipelines |
-| [Handwritten Digit Classifier](https://github.com/Mokshitsharma/Handwritten-Digit-Classifier) | Scaled SVM on scikit-learn's digits, 98% test accuracy | scikit-learn |
-| [Reddit Sentiment Analysis](https://github.com/Mokshitsharma/Reddit-Sentiment-Analysis) | TF-IDF with Logistic Regression and Naive Bayes on 50,000+ Reddit posts | scikit-learn |
 
 ### 🤖 Agent systems
 
@@ -177,24 +169,7 @@ Questions answered with SQL, Python and Power BI.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Paytm stock dashboard](https://github.com/Mokshitsharma/Paytm-stock-dashboard) | Share price since IPO, annotated with key events, against Jio Financial, HDFC Bank, ICICI Bank and SBI | Python ETL, Power BI |
-| [NIFTY 50 dashboard](https://github.com/Mokshitsharma/NIFTY50-Dashboard) | Fundamentals and price history for all 50 constituents | pandas, yfinance, Power BI |
-| [NIFTY 50 live](https://github.com/Mokshitsharma/NIFTY50-Live) | Polls prices and fundamentals for all 50 stocks every minute | yfinance |
 | [Zomato SQL analysis](https://github.com/Mokshitsharma/Zomato-SQL-EDA-Visualization) | ~9,500 restaurants in 15 countries: joins, CTEs and window functions | SQLite, pandas, Seaborn |
-| [Lamborghini sales](https://github.com/Mokshitsharma/Lamborghini-sales-analysis) | Customer segments, models, dealer performance against target, marketing ROI | Python, Power BI |
-| [BMW sales](https://github.com/Mokshitsharma/BMW-sales-analysis) | Worldwide sales 2010–2024 | pandas, Power BI |
-| [YouTube channel analysis](https://github.com/Mokshitsharma/YouTube-Channel-Analysis) | Every video of a channel via the YouTube Data API, engagement metrics | requests, pandas, Power BI |
-| [Quick-commerce inventory](https://github.com/Mokshitsharma/Quick-Commerce-Inventory) | 3,732 SKUs cleaned; 12.14% out of stock flagged in a low-stock report | pandas |
-| [EDA with pandas](https://github.com/Mokshitsharma/EDA-with-pandas) | Reusable EDA script for any CSV | pandas, matplotlib |
-
-### 👁️ Computer vision
-
-| Project | What it does | Stack |
-|---|---|---|
-| [Face Attendance](https://github.com/Mokshitsharma/Face-Attendance) | Register faces by webcam, recognise them live, log attendance, export reports by date | face_recognition, OpenCV, SQLite |
-| [MoodMate](https://github.com/Mokshitsharma/MoodMate) | Real-time facial emotion detection | Streamlit, deep learning |
-| [Face detection](https://github.com/Mokshitsharma/Face-Detection) | Real-time webcam face detection | OpenCV Haar cascades |
-| [Motion detection](https://github.com/Mokshitsharma/Motion-Detection) | Highlights moving objects with background subtraction | OpenCV, NumPy |
 
 ### 🏭 Production platforms
 
@@ -239,10 +214,6 @@ Beginner-friendly tutorials on how apps like Uber, Netflix, IRCTC and Rapido cou
 | Project | What it does | Stack |
 |---|---|---|
 | [WhatsApp Bulk Sender](https://github.com/Mokshitsharma/WhatsApp-Bulk-Sender) | Upload a contact list, map columns, send one message with an image to everyone | Full-stack web |
-| [WhatsApp automation](https://github.com/Mokshitsharma/WhatsApp-Message-Automation) | Personalised greetings from an Excel contact list | pywhatkit, pyautogui |
-| [Indian Stock Lookup](https://github.com/Mokshitsharma/Indian-Stock-Lookup) | Live NSE prices in a Flask site | Flask, yfinance |
-| [Stock price CLI](https://github.com/Mokshitsharma/Stock-Price-CLI) | Fundamentals with ticker autocomplete and live price | yfinance, prompt_toolkit |
-| [Finance tracker](https://github.com/Mokshitsharma/Finance-tracker) | Income and expense log with a running summary | Python standard library |
 
 <img src="assets/dividers/divider.svg" width="100%" alt="" />
 
