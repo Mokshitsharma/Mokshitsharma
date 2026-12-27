@@ -1,0 +1,26 @@
+name: Redraw the contribution city
+
+on:
+  schedule:
+    - cron: "40 18 * * *" # 00:10 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/city.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save it if it changed
+        run: |
+          git diff --quiet -- assets/city.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw the contribution city" -- assets/city.svg
+          git push
