@@ -1,4 +1,4 @@
-name: Redraw the contribution city
+name: Redraw the contribution graph
 
 on:
   schedule:
@@ -14,13 +14,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/city.py
+      - run: python3 scripts/graph.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Save it if it changed
         run: |
-          git diff --quiet -- assets/city.svg && exit 0
+          git diff --quiet -- assets/graph.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Redraw the contribution city" -- assets/city.svg
+          git commit -m "Redraw the contribution graph" -- assets/graph.svg
           git push

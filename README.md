@@ -17,7 +17,7 @@
 </tr>
 </table>
 
-<img src="assets/city.svg" width="100%" alt="My last year of GitHub contributions, drawn as a city with one block for each day" />
+<img src="assets/graph.svg" width="100%" alt="My last year of GitHub contributions, one blue box for each day" />
 
 ## Projects
 
