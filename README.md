@@ -3,7 +3,7 @@
 **[Portfolio](https://mokshitsharma27.vercel.app)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/mokshit-sharma-75b5ab305)** &nbsp; **[sharman48520@gmail.com](mailto:sharman48520@gmail.com)**
 
 **Now:** AI/ML engineer at Astrapse Labs.<br>
-**Before:** founding engineer (AI/ML) at Movigo, a delivery marketplace in Indore that ran in production until November 2026, and data science intern at Kangaroo Software.<br>
+**Before:** founding engineer (AI/ML) at Movigo, a delivery marketplace in Indore, and data science intern at Kangaroo Software.<br>
 **Also:** fourth year of an integrated B.Tech + M.Tech in AI and Data Science at DAVV, Indore. CGPA 8.2.
 
 <table>
@@ -102,7 +102,7 @@ Price targets with honest probabilities for 58 NSE stocks, scored in public ever
 
 **A city’s deliveries, built from zero.**
 
-A marketplace in Indore that ran in production until November 2026: the backend, two mobile apps and the AI on top.
+A marketplace in Indore: the backend, two mobile apps and the AI on top.
 
 - About **3x** order growth
 - Cancellations **40% to 12%**, price-match accuracy **65% to 92%**
