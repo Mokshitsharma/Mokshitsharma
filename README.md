@@ -52,13 +52,13 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 ### OSVYN
 
 **Hotel procurement** at Astrapse Labs, about 200 users ([live site](https://www.osvyn.asia)). Moves hotel buying out of registers and email.
-- Built and shipped: project setup from plain words, a plan checker, supplier ranking, a quote advisor and an assistant that answers from the hotel's own data
+- Built its AI from scratch: a brochure parser, project setup from plain words, a plan checker, supplier ranking, a quote advisor and an assistant that answers from the hotel's own data
 - Code works out every quantity and price; the model reads and explains. Runs on AWS EC2
 
 ### YaSalam
 
 **Live music, UAE** at Astrapse Labs, about 200 users ([live site](https://yasalam.music)). Supports local artists.
-- Redesigned its whole AI system: the assistant, the recommendation engine and a search that reads plain sentences
+- Built its AI system from scratch: the chatbot, the recommendation engine and a search that reads plain sentences
 - The assistant hands over to a person when needed, and solved tickets become approved answers
 
 The code of these three is private to the companies. [How I built them](https://mokshitsharma27.vercel.app/projects)
