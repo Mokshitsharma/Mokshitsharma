@@ -16,7 +16,7 @@
 <td width="50%" valign="top"><h3>About 3x</h3>order growth at Movigo</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>About 200 users each</h3>on OSVYN and YaSalam, two live platforms that run my AI features</td>
+<td width="50%" valign="top"><h3>5-7 weeks to 7 days</h3>to get hotel quotes on OSVYN, live with about 200 users</td>
 <td width="50%" valign="top"><h3>18%</h3>more sales on average for 12+ clients at Kangaroo</td>
 </tr>
 <tr>
@@ -52,12 +52,14 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 ### OSVYN
 
 **Hotel procurement** at Astrapse Labs, about 200 users ([live site](https://www.osvyn.asia)). Moves hotel buying out of registers and email.
-- Built its AI from scratch: a brochure parser, project setup from plain words, a plan checker, supplier ranking, a quote advisor and an assistant that answers from the hotel's own data
+- Quotes that took **5 to 7 weeks** now arrive in about **7 days**; a 50-page brochure is read in about **2 seconds, down from 20**
+- Built its AI: a brochure parser that fills in the hotel's values, project setup from plain words, a plan checker, supplier ranking, a quote advisor and an assistant that answers from the hotel's own data
 - Code works out every quantity and price; the model reads and explains. Runs on AWS EC2
 
 ### YaSalam
 
 **Live music, UAE** at Astrapse Labs, about 200 users ([live site](https://yasalam.music)). Supports local artists.
+- Nour, the chatbot I built, cut support calls by about **40%** and resolves about **80%** of chat tickets itself
 - Built its AI system from scratch: the chatbot, the recommendation engine and a search that reads plain sentences
 - The assistant hands over to a person when needed, and solved tickets become approved answers
 
