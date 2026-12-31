@@ -16,7 +16,7 @@
 <td width="50%" valign="top"><h3>About 3x</h3>order growth at Movigo</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>About 200 users each</h3>on two live platforms that run my AI features</td>
+<td width="50%" valign="top"><h3>About 200 users each</h3>on OSVYN and YaSalam, two live platforms that run my AI features</td>
 <td width="50%" valign="top"><h3>18%</h3>more sales on average for 12+ clients at Kangaroo</td>
 </tr>
 <tr>
@@ -49,11 +49,15 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 </tr>
 </table>
 
-**Hotel procurement platform** (Astrapse Labs, about 200 users). Moves hotel buying out of registers and email.
+### OSVYN
+
+**Hotel procurement** at Astrapse Labs, about 200 users ([live site](https://www.osvyn.asia)). Moves hotel buying out of registers and email.
 - Built and shipped: project setup from plain words, a plan checker, supplier ranking, a quote advisor and an assistant that answers from the hotel's own data
 - Code works out every quantity and price; the model reads and explains. Runs on AWS EC2
 
-**Live-music platform, UAE** (Astrapse Labs, about 200 users). Supports local artists.
+### YaSalam
+
+**Live music, UAE** at Astrapse Labs, about 200 users ([live site](https://yasalam.music)). Supports local artists.
 - Redesigned its whole AI system: the assistant, the recommendation engine and a search that reads plain sentences
 - The assistant hands over to a person when needed, and solved tickets become approved answers
 
