@@ -2,7 +2,7 @@
 
 **[Portfolio](https://mokshitsharma27.vercel.app)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/mokshit-sharma-75b5ab305)** &nbsp; **[sharman48520@gmail.com](mailto:sharman48520@gmail.com)**
 
-**AI Engineer | Agentic AI.** I build AI agents that do real work, safely: the model proposes, code checks, and a person approves the risky step.<br>
+**AI Engineer | Agentic AI.** I build AI agents that do real work, safely: the model proposes, code checks, and a person approves the risky step or sets the limits.<br>
 **Second strength:** software engineering in Java, data structures and algorithms, system design and backends.
 
 **Now:** AI/ML engineer at Astrapse Labs.<br>
@@ -15,7 +15,7 @@
 <td width="50%" valign="top"><h3>About 3x</h3>order growth at Movigo</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>83.3%</h3>accuracy on Sensei’s next-day price targets, against a 63.8% baseline</td>
+<td width="50%" valign="top"><h3>83.3%</h3>accuracy on whether a stock touches its next-day price target, against a 63.8% baseline (Sensei)</td>
 <td width="50%" valign="top"><h3>18%</h3>more sales on average for 12+ clients at Kangaroo</td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@ A voice coach that bluffs like a real shopkeeper, in 10 Indian languages, then s
 
 Price targets with honest probabilities for 58 NSE stocks, scored in public every trading day.
 
-- **83.3%** accuracy on next-day targets, baseline **63.8%**
+- **83.3%** accuracy on whether a stock touches its next-day price target, against a **63.8%** baseline
 - **262** tests
 
 [Live site](https://sensei-1.vercel.app) &nbsp; [Code](https://github.com/Mokshitsharma/Sensei)
@@ -144,7 +144,7 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 
 **LLM and ML**
 
-- [docIQ](https://github.com/Mokshitsharma/docIQ): every answer shows the page it came from ([live demo](https://doc-iq-rose.vercel.app)). On unseen real contracts, the right passage was in the top 5 for **97 of 100** standard questions and **82 of 100** in everyday wording
+- [docIQ](https://github.com/Mokshitsharma/docIQ): every answer shows the page it came from ([live demo](https://doc-iq-rose.vercel.app)). On unseen real contracts, the right passage was in the top 5 for **97 of 100** standard questions and **180 of 200** in everyday wording
 - [CricXAI](https://github.com/Mokshitsharma/CricXAI): what to bowl next, and why ([live demo](https://cricxai.streamlit.app)). Learned from **1.36 million** real deliveries in **2,569** ODIs
 - [Customer Churn XAI](https://github.com/Mokshitsharma/Customer-Churn-XAI): who will leave, and how to keep them ([live demo](https://customer-churn-explanation.streamlit.app)). ROC-AUC **0.834** on **970,960** real KKBox customers, against 0.782 for logistic regression
 - [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics): spreadsheet in, full report out. Weekly sales forecast error **24.3%** lower than repeating last week, on real shop data
