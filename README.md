@@ -1,6 +1,9 @@
-<a href="https://mokshitsharma27.vercel.app"><img src="assets/hero.svg" width="100%" alt="Mokshit Sharma. AI/ML engineer. I build agents that do real work." /></a>
+<a href="https://mokshitsharma27.vercel.app"><img src="assets/hero.svg" width="100%" alt="Mokshit Sharma. AI Engineer, Agentic AI. I build AI agents that do real work, safely." /></a>
 
 **[Portfolio](https://mokshitsharma27.vercel.app)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/mokshit-sharma-75b5ab305)** &nbsp; **[sharman48520@gmail.com](mailto:sharman48520@gmail.com)**
+
+**AI Engineer | Agentic AI.** I build AI agents that do real work, safely: the model proposes, code checks, and a person approves the risky step.<br>
+**Second strength:** software engineering in Java, data structures and algorithms, system design and backends.
 
 **Now:** AI/ML engineer at Astrapse Labs.<br>
 **Before:** founding engineer (AI/ML) at Movigo, a delivery marketplace in Indore, and data science intern at Kangaroo Software.<br>
@@ -17,7 +20,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>60.9% to 75.1%</h3>on ACEBench tool calls, after I fine-tuned Qwen3-1.7B</td>
-<td width="50%" valign="top"><h3>15 projects</h3>9 of them live to try below, with 3,600+ automated tests</td>
+<td width="50%" valign="top"><h3>15 projects</h3>9 of them live to try below, with 4,700+ automated tests</td>
 </tr>
 </table>
 
@@ -53,10 +56,28 @@ A team of AI agents that finds jobs, scores them, applies on 12 job boards and a
 
 Escrow for work that AI agents hire people to do. AI judges the photo, but only code can release the money.
 
-- **50 of 50** changed receipts caught
-- **551** tests, plus **13** in the browser
+- On 100 real photos with simulated cheating: **294 of 300** reused copies caught, **0 of 50** genuine photos held
+- **555** tests, plus **13** in the browser
 
 [Live demo](https://settleai-07ue.onrender.com) &nbsp; [Code](https://github.com/Mokshitsharma/settleai)
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://github.com/Mokshitsharma/ToolForge"><img src="assets/toolforge.svg" width="100%" alt="ToolForge: API spec in. Agent tools out." /></a></td>
+<td valign="top">
+
+### ToolForge
+
+**API spec in. Agent tools out.**
+
+Agents read an API, build a tool server for it, test it live and check it for security holes. It includes my own fine-tuned tool-calling model.
+
+- **99 of 100** servers built from unseen real API specs start and list their tools
+- Fine-tuned **Qwen3-1.7B** with QLoRA: ACEBench tool calls **60.9% to 75.1%**
+- **401** tests
+
+[Code](https://github.com/Mokshitsharma/ToolForge) &nbsp; [Fine-tuning results](https://github.com/Mokshitsharma/ToolForge/blob/main/docs/tool-calling-model-results.md)
 
 </td>
 </tr>
@@ -111,46 +132,29 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 
 </td>
 </tr>
-<tr>
-<td width="46%"><a href="https://github.com/Mokshitsharma/ToolForge"><img src="assets/toolforge.svg" width="100%" alt="ToolForge: API spec in. Agent tools out." /></a></td>
-<td valign="top">
-
-### ToolForge
-
-**API spec in. Agent tools out.**
-
-Agents read an API, build a tool server for it, test it live and check it for security holes. It includes my own fine-tuned tool-calling model.
-
-- Fine-tuned **Qwen3-1.7B** with QLoRA: ACEBench tool calls **60.9% to 75.1%**, BFCL live **66.1% to 67.6%**
-- **1,887** endpoints read from **18** real APIs, **371** tests
-
-[Code](https://github.com/Mokshitsharma/ToolForge) &nbsp; [Fine-tuning results](https://github.com/Mokshitsharma/ToolForge/blob/main/docs/tool-calling-model-results.md)
-
-</td>
-</tr>
 </table>
 
 <details>
 <summary><b>More projects</b></summary>
 <br>
 
-**AI agents and language models**
+**Agents and Voice**
 
 - [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk): haggle with a shop out loud, in your browser ([live demo](https://voicedesk-vv03.onrender.com)). **1,000,000** simulated bargains, none sold below the floor price
-- [docIQ](https://github.com/Mokshitsharma/docIQ): every answer shows the page it came from ([live demo](https://doc-iq-rose.vercel.app)). Right passage in the top 5 for **98.3%** of test questions
-- [AI Brand Assistant](https://github.com/Mokshitsharma/ai-brand-assistant): a strategist that never forgets your brand ([live demo](https://aibrandassistantms.vercel.app)). **36** tests
 
-**Machine learning and data**
+**LLM and ML**
 
+- [docIQ](https://github.com/Mokshitsharma/docIQ): every answer shows the page it came from ([live demo](https://doc-iq-rose.vercel.app)). On unseen real contracts, the right passage was in the top 5 for **97 of 100** standard questions and **82 of 100** in everyday wording
 - [CricXAI](https://github.com/Mokshitsharma/CricXAI): what to bowl next, and why ([live demo](https://cricxai.streamlit.app)). Learned from **1.36 million** real deliveries in **2,569** ODIs
-- [Customer Churn XAI](https://github.com/Mokshitsharma/Customer-Churn-XAI): who will leave, and how to keep them ([live demo](https://customer-churn-explanation.streamlit.app))
-- [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics): spreadsheet in, full report out
+- [Customer Churn XAI](https://github.com/Mokshitsharma/Customer-Churn-XAI): who will leave, and how to keep them ([live demo](https://customer-churn-explanation.streamlit.app)). ROC-AUC **0.834** on **970,960** real KKBox customers, against 0.782 for logistic regression
+- [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics): spreadsheet in, full report out. Weekly sales forecast error **24.3%** lower than repeating last week, on real shop data
+- [AI Brand Assistant](https://github.com/Mokshitsharma/ai-brand-assistant): a strategist that never forgets your brand ([live demo](https://aibrandassistantms.vercel.app)). **36** tests
+- [GanitGuru](https://github.com/Mokshitsharma/Ganitguru): an AI maths teacher that finds the first wrong step, in English or Hindi. **801** tests
 
-**Full-stack systems**
+**Software Engineering**
 
+- [RouteCore](https://github.com/Mokshitsharma/RouteCore): route planning in Java on hand-built data structures. On **200** real Amazon routes, travel time was a median **10.5%** shorter than the driver's order
 - [System Design Atlas](https://github.com/Mokshitsharma/System-Design-Atlas): how the big apps could work ([live site](https://sdatlas.vercel.app)). **121** platforms and **25** architecture patterns
-- [RouteCore](https://github.com/Mokshitsharma/RouteCore): route planning on hand-built data structures. Nearest stop found **408 times** faster than brute force
-- [Hyperlocal Marketplace](https://github.com/Mokshitsharma/Hyperlocal-Marketplace): from the corner shop to your door. **56** backend tests
 
 </details>
 
@@ -168,4 +172,5 @@ Agents read an API, build a tool server for it, test it live and check it for se
 
 ## What I work with
 
-Python, TypeScript, SQL, LangGraph, MCP, RAG, QLoRA fine-tuning, PyTorch, LightGBM, SHAP, FastAPI, Node.js, React, Flutter, Docker, AWS
+**AI:** LangGraph, MCP, RAG, voice agents, QLoRA fine-tuning, PyTorch, LightGBM, SHAP<br>
+**Software:** Python, Java, TypeScript, SQL, data structures and algorithms, system design, FastAPI, Node.js, PostgreSQL, MongoDB, Docker, AWS
