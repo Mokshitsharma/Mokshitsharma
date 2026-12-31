@@ -3,7 +3,8 @@
 **[Portfolio](https://mokshitsharma27.vercel.app)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/mokshit-sharma-75b5ab305)** &nbsp; **[sharman48520@gmail.com](mailto:sharman48520@gmail.com)**
 
 **AI Engineer | Agentic AI.** I build AI agents that do real work, safely: the model proposes, code checks, and a person approves the risky step or sets the limits.<br>
-**Second strength:** software engineering in Java, data structures and algorithms, system design and backends.
+**Shipped to production:** AI on three platforms with real users.<br>
+**Behind the AI:** system design, databases, operating systems, AWS, Java, data structures and algorithms.
 
 **Now:** AI/ML engineer at Astrapse Labs.<br>
 **Before:** founding engineer (AI/ML) at Movigo, a delivery marketplace in Indore, and data science intern at Kangaroo Software.<br>
@@ -15,37 +16,52 @@
 <td width="50%" valign="top"><h3>About 3x</h3>order growth at Movigo</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>83.3%</h3>accuracy on whether a stock touches its next-day price target, against a 63.8% baseline (Sensei)</td>
+<td width="50%" valign="top"><h3>About 200 users each</h3>on two live platforms that run my AI features</td>
 <td width="50%" valign="top"><h3>18%</h3>more sales on average for 12+ clients at Kangaroo</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>60.9% to 75.1%</h3>on ACEBench tool calls, after I fine-tuned Qwen3-1.7B</td>
-<td width="50%" valign="top"><h3>15 projects</h3>9 of them live to try below, with 4,700+ automated tests</td>
+<td width="50%" valign="top"><h3>294 of 300</h3>reused photos caught by SettleAI, with 0 of 50 genuine ones held</td>
 </tr>
 </table>
 
 <img src="assets/graph.svg" width="100%" alt="My last year of GitHub contributions, one blue box for each day" />
 
-## Projects
+## Shipped to production
 
 <table>
 <tr>
-<td width="46%"><a href="https://github.com/Mokshitsharma/Naman/blob/HEAD/media/naman-v0.14.mp4"><img src="assets/naman.svg" width="100%" alt="Naman: Applies for jobs while I sleep." /></a></td>
+<td width="46%"><a href="https://mokshitsharma27.vercel.app/projects/movigo"><img src="assets/movigo.svg" width="100%" alt="Movigo: A city’s deliveries, built from zero." /></a></td>
 <td valign="top">
 
-### Naman
+### Movigo
 
-**Applies for jobs while I sleep.**
+**A city’s deliveries, built from zero.**
 
-A team of AI agents that finds jobs, scores them, applies on 12 job boards and answers the emails.
+A marketplace in Indore: the backend, two mobile apps and the AI on top.
 
-- **74** applications and **15** replies in one week
-- **12** job boards, **1,796** tests
+- About **3x** order growth
+- Cancellations **40% to 12%**, price-match accuracy **65% to 92%**
 
-[Demo video](https://github.com/Mokshitsharma/Naman/blob/HEAD/media/naman-v0.14.mp4) &nbsp; [Showcase](https://github.com/Mokshitsharma/Naman)
+[How I built it](https://mokshitsharma27.vercel.app/projects/movigo)
 
 </td>
 </tr>
+</table>
+
+**Hotel procurement platform** (Astrapse Labs, about 200 users). Moves hotel buying out of registers and email.
+- Built and shipped: project setup from plain words, a plan checker, supplier ranking, a quote advisor and an assistant that answers from the hotel's own data
+- Code works out every quantity and price; the model reads and explains. Runs on AWS EC2
+
+**Live-music platform, UAE** (Astrapse Labs, about 200 users). Supports local artists.
+- Redesigned its whole AI system: the assistant, the recommendation engine and a search that reads plain sentences
+- The assistant hands over to a person when needed, and solved tickets become approved answers
+
+The code of these three is private to the companies. [How I built them](https://mokshitsharma27.vercel.app/projects)
+
+## Built by me
+
+<table>
 <tr>
 <td width="46%"><a href="https://settleai-07ue.onrender.com"><img src="assets/settleai.svg" width="100%" alt="SettleAI: Proof first. Payout second." /></a></td>
 <td valign="top">
@@ -60,24 +76,6 @@ Escrow for work that AI agents hire people to do. AI judges the photo, but only 
 - **555** tests, plus **13** in the browser
 
 [Live demo](https://settleai-07ue.onrender.com) &nbsp; [Code](https://github.com/Mokshitsharma/settleai)
-
-</td>
-</tr>
-<tr>
-<td width="46%"><a href="https://github.com/Mokshitsharma/ToolForge"><img src="assets/toolforge.svg" width="100%" alt="ToolForge: API spec in. Agent tools out." /></a></td>
-<td valign="top">
-
-### ToolForge
-
-**API spec in. Agent tools out.**
-
-Agents read an API, build a tool server for it, test it live and check it for security holes. It includes my own fine-tuned tool-calling model.
-
-- **99 of 100** servers built from unseen real API specs start and list their tools
-- Fine-tuned **Qwen3-1.7B** with QLoRA: ACEBench tool calls **60.9% to 75.1%**
-- **401** tests
-
-[Code](https://github.com/Mokshitsharma/ToolForge) &nbsp; [Fine-tuning results](https://github.com/Mokshitsharma/ToolForge/blob/main/docs/tool-calling-model-results.md)
 
 </td>
 </tr>
@@ -99,36 +97,20 @@ A voice coach that bluffs like a real shopkeeper, in 10 Indian languages, then s
 </td>
 </tr>
 <tr>
-<td width="46%"><a href="https://sensei-1.vercel.app"><img src="assets/sensei-ai.svg" width="100%" alt="Sensei AI: Every stock call gets marked." /></a></td>
+<td width="46%"><a href="https://github.com/Mokshitsharma/ToolForge"><img src="assets/toolforge.svg" width="100%" alt="ToolForge: API spec in. Agent tools out." /></a></td>
 <td valign="top">
 
-### Sensei AI
+### ToolForge
 
-**Every stock call gets marked.**
+**API spec in. Agent tools out.**
 
-Price targets with honest probabilities for 58 NSE stocks, scored in public every trading day.
+Agents read an API, build a tool server for it, test it live and check it for security holes. It includes my own fine-tuned tool-calling model.
 
-- **83.3%** accuracy on whether a stock touches its next-day price target, against a **63.8%** baseline
-- **262** tests
+- **99 of 100** servers built from unseen real API specs start and list their tools
+- Fine-tuned **Qwen3-1.7B** with QLoRA: ACEBench tool calls **60.9% to 75.1%**
+- **401** tests
 
-[Live site](https://sensei-1.vercel.app) &nbsp; [Code](https://github.com/Mokshitsharma/Sensei)
-
-</td>
-</tr>
-<tr>
-<td width="46%"><a href="https://mokshitsharma27.vercel.app/projects/movigo"><img src="assets/movigo.svg" width="100%" alt="Movigo: A city’s deliveries, built from zero." /></a></td>
-<td valign="top">
-
-### Movigo
-
-**A city’s deliveries, built from zero.**
-
-A marketplace in Indore: the backend, two mobile apps and the AI on top.
-
-- About **3x** order growth
-- Cancellations **40% to 12%**, price-match accuracy **65% to 92%**
-
-[How I built it](https://mokshitsharma27.vercel.app/projects/movigo)
+[Code](https://github.com/Mokshitsharma/ToolForge) &nbsp; [Fine-tuning results](https://github.com/Mokshitsharma/ToolForge/blob/main/docs/tool-calling-model-results.md)
 
 </td>
 </tr>
@@ -140,11 +122,13 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 
 **Agents and Voice**
 
+- [Naman](https://github.com/Mokshitsharma/Naman): a team of AI agents that finds jobs, checks every claim and applies within limits I set ([demo video](https://github.com/Mokshitsharma/Naman/blob/HEAD/media/naman-v0.14.mp4)). **74** applications and **15** replies in one week
 - [VoiceDesk](https://github.com/Mokshitsharma/VoiceDesk): haggle with a shop out loud, in your browser ([live demo](https://voicedesk-vv03.onrender.com)). **1,000,000** simulated bargains, none sold below the floor price
 
 **LLM and ML**
 
 - [docIQ](https://github.com/Mokshitsharma/docIQ): every answer shows the page it came from ([live demo](https://doc-iq-rose.vercel.app)). On unseen real contracts, the right passage was in the top 5 for **97 of 100** standard questions and **180 of 200** in everyday wording
+- [Sensei AI](https://github.com/Mokshitsharma/Sensei): price targets for 58 NSE stocks, scored in public every trading day ([live site](https://sensei-1.vercel.app)). **83.3%** accuracy on whether a stock touches its next-day target, against a **63.8%** baseline
 - [CricXAI](https://github.com/Mokshitsharma/CricXAI): what to bowl next, and why ([live demo](https://cricxai.streamlit.app)). Learned from **1.36 million** real deliveries in **2,569** ODIs
 - [Customer Churn XAI](https://github.com/Mokshitsharma/Customer-Churn-XAI): who will leave, and how to keep them ([live demo](https://customer-churn-explanation.streamlit.app)). ROC-AUC **0.834** on **970,960** real KKBox customers, against 0.782 for logistic regression
 - [AI Business Analytics](https://github.com/Mokshitsharma/AI-Business-Analytics): spreadsheet in, full report out. Weekly sales forecast error **24.3%** lower than repeating last week, on real shop data
@@ -172,5 +156,5 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 
 ## What I work with
 
-**AI:** LangGraph, MCP, RAG, voice agents, QLoRA fine-tuning, PyTorch, LightGBM, SHAP<br>
-**Software:** Python, Java, TypeScript, SQL, data structures and algorithms, system design, FastAPI, Node.js, PostgreSQL, MongoDB, Docker, AWS
+**AI:** LangGraph, MCP, RAG, voice agents, recommendation systems, QLoRA fine-tuning, PyTorch, LightGBM, SHAP<br>
+**Software:** Python, Java, TypeScript, SQL, data structures and algorithms, system design, databases, operating systems, FastAPI, Flask, Django, Node.js, PostgreSQL, MongoDB, Docker, AWS
