@@ -2,7 +2,7 @@
 
 **[Portfolio](https://mokshitsharma27.vercel.app)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/mokshit-sharma-75b5ab305)** &nbsp; **[sharman48520@gmail.com](mailto:sharman48520@gmail.com)**
 
-**AI Engineer | Agentic AI.** I build AI agents that do real work, safely: the model proposes, code checks, and a person approves the risky step or sets the limits.<br>
+**AI/ML Engineer | Agentic AI.** I build AI agents that do real work, safely: the model proposes, code checks, and a person approves the risky step or sets the limits.<br>
 **Shipped to production:** AI on three platforms with real users.<br>
 **Behind the AI:** system design, databases, operating systems, AWS, Java, data structures and algorithms.
 
@@ -163,4 +163,4 @@ Agents read an API, build a tool server for it, test it live and check it for se
 ## What I work with
 
 **AI:** LangGraph, MCP, RAG, voice agents, recommendation systems, QLoRA fine-tuning, PyTorch, LightGBM, SHAP<br>
-**Software:** Python, Java, TypeScript, SQL, data structures and algorithms, system design, databases, operating systems, FastAPI, Flask, Django, Node.js, PostgreSQL, MongoDB, Docker, AWS
+**Software:** Python, Java, SQL, data structures and algorithms, system design, FastAPI, Docker, AWS
