@@ -59,7 +59,7 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 ### Live Music Platform (UAE)
 
 **Live music, UAE** at an AI startup, about 200 users. Supports local artists.
-- Nour, the chatbot I built, cut support calls by about **40%** and resolves about **80%** of chat tickets itself
+- The chatbot I built cut support calls by about **40%** and resolves about **80%** of chat tickets itself
 - Built its AI system from scratch: the chatbot, the recommendation engine and a search that reads plain sentences
 - The assistant hands over to a person when needed, and solved tickets become approved answers
 
