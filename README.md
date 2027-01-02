@@ -31,7 +31,7 @@
 
 <table>
 <tr>
-<td width="46%"><a href="https://mokshitsharma27.vercel.app/projects/movigo"><img src="assets/movigo.svg" width="100%" alt="A city’s deliveries, built from zero." /></a></td>
+<td width="46%"><a href="https://mokshitsharma27.vercel.app/projects/logistics-marketplace"><img src="assets/logistics-marketplace.svg" width="100%" alt="A city’s deliveries, built from zero." /></a></td>
 <td valign="top">
 
 ### Logistics Marketplace
@@ -43,7 +43,7 @@ A marketplace in Indore: the backend, two mobile apps and the AI on top.
 - About **3x** order growth
 - Cancellations **40% to 12%**, price-match accuracy **65% to 92%**
 
-[How I built it](https://mokshitsharma27.vercel.app/projects/movigo)
+[How I built it](https://mokshitsharma27.vercel.app/projects/logistics-marketplace)
 
 </td>
 </tr>
