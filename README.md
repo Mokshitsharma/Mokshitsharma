@@ -6,14 +6,14 @@
 **Shipped to production:** AI on three platforms with real users.<br>
 **Behind the AI:** system design, databases, operating systems, AWS, Java, data structures and algorithms.
 
-**Now:** AI/ML engineer at Astrapse Labs.<br>
-**Before:** founding engineer (AI/ML) at Movigo, a delivery marketplace in Indore, and data science intern at Kangaroo Software.<br>
+**Now:** AI/ML engineer at an AI startup.<br>
+**Before:** founding engineer (AI/ML) at a logistics startup in Indore, and data science intern at Kangaroo Software.<br>
 **Also:** fourth year of an integrated B.Tech + M.Tech in AI and Data Science at DAVV, Indore. CGPA 8.2.
 
 <table>
 <tr>
 <td width="50%" valign="top"><h3>81%</h3>of support calls resolved by my voice agent</td>
-<td width="50%" valign="top"><h3>About 3x</h3>order growth at Movigo</td>
+<td width="50%" valign="top"><h3>About 3x</h3>order growth at a logistics startup</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>5-7 weeks to 7 days</h3>to get hotel quotes on OSVYN, live with about 200 users</td>
@@ -31,10 +31,10 @@
 
 <table>
 <tr>
-<td width="46%"><a href="https://mokshitsharma27.vercel.app/projects/movigo"><img src="assets/movigo.svg" width="100%" alt="Movigo: A city’s deliveries, built from zero." /></a></td>
+<td width="46%"><a href="https://mokshitsharma27.vercel.app/projects/movigo"><img src="assets/movigo.svg" width="100%" alt="A city’s deliveries, built from zero." /></a></td>
 <td valign="top">
 
-### Movigo
+### Logistics Marketplace
 
 **A city’s deliveries, built from zero.**
 
